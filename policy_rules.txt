@@ -1,0 +1,21 @@
+[RULE-1: PREMATURE REDEMPTION LOCK-IN]
+Standard bond holders under age 60 are not eligible for premature redemption before completing 7 years.
+Senior citizens aged 60 to 69 may redeem prematurely after 6 years of holding.
+Senior citizens aged 70 to 79 may redeem prematurely after 5 years of holding.
+Super senior citizens aged 80 and above may redeem prematurely after 4 years of holding.
+
+[RULE-2: PREMATURE REDEMPTION PENALTY]
+Approved premature redemptions incur a penalty equal to 50% of the last 6 months' interest payout.
+No penalty applies to normal maturity redemptions after the full 7-year lock-in period.
+
+[RULE-3: HIGH-VALUE AUDIT THRESHOLD]
+Any single transaction of INR 500,000 or more must be flagged for compliance audit review.
+Failed transactions above INR 500,000 require escalation within 24 hours.
+
+[RULE-4: FAILED SETTLEMENT SLA]
+Failed settlement payouts must be reconciled and re-initiated within T+2 business days.
+Pending transactions older than 5 business days must be escalated to Operations.
+
+[RULE-5: NOMINATION AND KYC]
+Each bond account may register up to 3 nominees with percentage allocations totaling 100%.
+HNI accounts require KYC re-verification every 2 years; Standard and Premium accounts every 5 years.
